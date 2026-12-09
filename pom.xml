@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.epimorphics</groupId>
   <artifactId>appbase</artifactId>
-  <version>4.0.13-SNAPSHOT</version>
+  <version>5.0.0-SNAPSHOT</version>
   <name>appbase - server utilities</name>
 
   <scm>
@@ -15,8 +15,8 @@
     <maven.compiler.source>21</maven.compiler.source>
     <maven.compiler.target>21</maven.compiler.target>
     <tomcat.version>11.0.29</tomcat.version>
-    <jena.version>5.6.0</jena.version>
-    <lib.version>4.0.7</lib.version>
+    <jena.version>6.3.0</jena.version>
+    <lib.version>5.0.0-SNAPSHOT</lib.version>
     <jersey.version>3.1.11</jersey.version>
     <jetty.version>12.1.13</jetty.version>
   </properties>
